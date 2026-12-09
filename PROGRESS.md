@@ -78,4 +78,7 @@
    调用量仍远低于限额。
 4. 极简网页看板（读最新 JSON 渲染，带署名）+ README 截图、≤3 分钟
    演示视频，按原时间表 12-13–12-14 做。
-5. GitHub 仓库归属等 zhang 确认后再建（SCAFFOLD.md 里的待确认项）。
+5. ~~GitHub 仓库归属等 zhang 确认后再建~~ 已完成：2026-12-09 zhang 拍板
+   @sea503，仓库 https://github.com/sea503/long-tail-radar 已建并推送
+   （src + docs + README + PROGRESS + samples 最新一期简报/排名；推送前
+   已用密钥原文全目录 grep 核验，无真实 key 入库）。

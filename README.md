@@ -1,7 +1,7 @@
 # Long-Tail Breakout Radar — Solana 长尾代币爆发雷达代理
 
-> DRAFT scaffold, prepared 2026-12-08. Built from 2026-12-08 for the Solana
-> "Long Tail" hackathon (Superteam × CoinGecko), AI Agents track.
+> A fresh project, built from 2026-12-08 for the Solana "Long Tail"
+> hackathon (Superteam × CoinGecko), AI Agents track.
 > Data by CoinGecko API.
 
 An agent that researches, monitors and reports on live CoinGecko data for
@@ -12,10 +12,10 @@ auto-trading, no movement of funds.
 
 ## Status
 
-Phase 1 done (2026-12-08): live data pipeline + scoring + ranked report,
-verified end-to-end on real CoinGecko data. The agent now runs hourly,
-storing a time series of snapshots. See `PROGRESS.md` for run results
-and API quirks. Next: weight tuning, screenshots and the demo video.
+Feature-complete (2026-12-10): live data pipeline + five-dimension
+scoring + ranked briefs, running hourly since 2026-12-08 and storing a
+time series of snapshots; live dashboard and demo video published
+(below). See `PROGRESS.md` for run results and API quirks.
 
 ## Live demo
 
@@ -24,7 +24,25 @@ hourly snapshot rendered as a ranked table with per-dimension scores;
 click any row for the evidence behind its score. The page in
 `dashboard/` is generated from the agent's ranking JSON by
 `gen_dashboard.py` (snapshot data baked in; no API key involved).
+
+**Demo video (2 min, narrated): https://sea503.github.io/long-tail-radar/demo.mp4**
+
 Data by CoinGecko API.
+
+## Screenshots
+
+![Dashboard — ranked snapshot](docs/screenshots/dashboard.png)
+*The hourly snapshot as a ranked table: total score, five dimension
+scores, price, 24h change, volume, liquidity, pool age. Data by
+CoinGecko API.*
+
+![Evidence view](docs/screenshots/dashboard-evidence.png)
+*Clicking a row expands the evidence behind its score — raw figures,
+risk warnings (here: mint and freeze authority still active) and links
+to Solscan / GeckoTerminal. Data by CoinGecko API.*
+
+![Mobile view](docs/screenshots/dashboard-mobile.png)
+*The same snapshot on a phone-width layout. Data by CoinGecko API.*
 
 ## Install
 
@@ -69,9 +87,9 @@ per the hackathon attribution guide.
 
 ## Submission checklist (official "What to submit")
 
-- [ ] Live demo / repo link
-- [ ] Public GitHub repo (README + `.env.example`, no real key in repo)
-- [ ] Demo video ≤ 3 min (YouTube / Loom / X, public link)
-- [ ] 2–4 screenshots or GIFs
-- [ ] "How CoinGecko API is used" + "How Solana is used" sections (above)
-- [ ] Note what was newly built from 2026-12-08 (this is a fresh project)
+- [x] Live demo / repo link
+- [x] Public GitHub repo (README + `.env.example`, no real key in repo)
+- [x] Demo video ≤ 3 min (public link, in "Live demo" above)
+- [x] 2–4 screenshots or GIFs
+- [x] "How CoinGecko API is used" + "How Solana is used" sections (above)
+- [x] Note what was newly built from 2026-12-08 (this is a fresh project)

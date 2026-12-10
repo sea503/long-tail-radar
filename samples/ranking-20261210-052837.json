@@ -1,0 +1,1448 @@
+{
+ "generated_at_utc": "2026-12-10T05:28:37.548562+00:00",
+ "attribution": "Data by CoinGecko API",
+ "network": "solana",
+ "api_calls_this_run": 25,
+ "universe": {
+  "candidates_after_dedupe": 89,
+  "enriched_with_token_info": 20,
+  "passed_hard_filters": 20,
+  "filtered_out": 0
+ },
+ "top_gainers_in_universe_h24": [
+  {
+   "symbol": "Starknet",
+   "token_address": "3TGn9f96ebkZ4URBSt3gZX5X6wLn1ARZarE4qsZYRiDH",
+   "change_h24_pct": 2660435847.129
+  },
+  {
+   "symbol": "QRL",
+   "token_address": "Bh1qGgFLQPZaVmbWxaW4QFzctt4g4gYcsywRmcARvjUq",
+   "change_h24_pct": 4670633.85
+  },
+  {
+   "symbol": "STRN",
+   "token_address": "BbDNAy6X1B9XpSaSt6NG5HiUvbaKjkWEZLPRn5ZdcgXG",
+   "change_h24_pct": 1535010.963
+  },
+  {
+   "symbol": "GTA 7 VII",
+   "token_address": "9Mwbw22Fh4ipbjsuzdtvK5LZaBJTDY9qsdECqF7eZoB2",
+   "change_h24_pct": 186701.15
+  },
+  {
+   "symbol": "STRN",
+   "token_address": "HyUiN3jjLVwtkx6ga2hCuJJCc6FcTGLai6QamdaDKGgM",
+   "change_h24_pct": 84532.047
+  }
+ ],
+ "results": [
+  {
+   "rank": 1,
+   "symbol": "UKFLMS",
+   "name": "UK FINANCIAL MOONSHOT TOKEN",
+   "token_address": "A5RibsKRabNKXRNDi7GULusJ8TSDLRT3AjfZo2EhTwhZ",
+   "pool_address": "56qoem23TVXKNZx4v6xXFWMi9JUu2spEzCi3zzwEed6t",
+   "sources": [
+    "top_volume"
+   ],
+   "score": 75.4,
+   "components": {
+    "volume_spike": {
+     "score": 82.5,
+     "evidence": {
+      "volume_h24_usd": 19232055.973911,
+      "turnover_h24_vs_mcap": 177.934,
+      "volume_accel_h1_annualised_vs_h24": 5.0,
+      "unique_traders_h24": 2025
+     }
+    },
+    "liquidity": {
+     "score": 90.2,
+     "evidence": {
+      "reserve_usd": 182319.1529,
+      "liquidity_to_mcap": 1.687
+     }
+    },
+    "holder_structure": {
+     "score": 50.0,
+     "evidence": {
+      "note": "holder distribution unavailable",
+      "holders_count": null
+     }
+    },
+    "safety": {
+     "score": 53.5,
+     "evidence": {
+      "gt_score": 73.50649350649351,
+      "penalties": {
+       "mint_authority_active": true,
+       "freeze_authority_active": true
+      },
+      "is_honeypot": "unknown"
+     }
+    },
+    "momentum_persistence": {
+     "score": 97.2,
+     "evidence": {
+      "price_change_pct": {
+       "m30": 7.38,
+       "h1": 17.819,
+       "h6": 93.085,
+       "h24": 93.085
+      },
+      "positive_window_fraction": 1.0,
+      "note": null
+     }
+    }
+   },
+   "market": {
+    "price_usd": 0.00010804889245977608,
+    "change_h24_pct": 93.085,
+    "volume_h24_usd": 19232055.973911,
+    "reserve_usd": 182319.1529,
+    "market_cap_usd": null,
+    "fdv_usd": 108085.4892,
+    "pool_age_hours": 3.1
+   },
+   "read": "24h volume $19.23M is 177.9x market cap/FDV; last-hour volume runs at 5.0x the daily pace; liquidity $182.3k; gt_score 74/100; WARNING: mint authority still active; WARNING: freeze authority still active."
+  },
+  {
+   "rank": 2,
+   "symbol": "TWO",
+   "name": "TwoStrangers",
+   "token_address": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
+   "pool_address": "HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo",
+   "sources": [
+    "trending"
+   ],
+   "score": 66.4,
+   "components": {
+    "volume_spike": {
+     "score": 66.8,
+     "evidence": {
+      "volume_h24_usd": 3206443.72435252,
+      "turnover_h24_vs_mcap": 3.635,
+      "volume_accel_h1_annualised_vs_h24": 1.11,
+      "unique_traders_h24": 11582
+     }
+    },
+    "liquidity": {
+     "score": 37.8,
+     "evidence": {
+      "reserve_usd": 72899.1957,
+      "liquidity_to_mcap": 0.083
+     }
+    },
+    "holder_structure": {
+     "score": 75.2,
+     "evidence": {
+      "holders_count": 2815,
+      "top10_holders_pct": 23.4479,
+      "top_11_20_pct": 8.9614,
+      "rest_pct": 54.8015
+     }
+    },
+    "safety": {
+     "score": 58.7,
+     "evidence": {
+      "gt_score": 78.7012987012987,
+      "penalties": {
+       "mint_authority_active": true,
+       "freeze_authority_active": true,
+       "developer_holding_pct": 0.04
+      },
+      "is_honeypot": "unknown"
+     }
+    },
+    "momentum_persistence": {
+     "score": 100.0,
+     "evidence": {
+      "price_change_pct": {
+       "m30": 2.076,
+       "h1": 32.851,
+       "h6": 18.326,
+       "h24": 3309.305
+      },
+      "positive_window_fraction": 1.0,
+      "note": null
+     }
+    }
+   },
+   "market": {
+    "price_usd": 0.0009415014103377631,
+    "change_h24_pct": 3309.305,
+    "volume_h24_usd": 3206443.72435252,
+    "reserve_usd": 72899.1957,
+    "market_cap_usd": 882077.796492335,
+    "fdv_usd": 882077.796492335,
+    "pool_age_hours": 17.3
+   },
+   "read": "24h volume $3.21M is 3.63x market cap/FDV; liquidity $72.9k; top-10 holders own 23.4% of supply across 2815 holders; gt_score 79/100; WARNING: mint authority still active; WARNING: freeze authority still active; developer holds 0.0%."
+  },
+  {
+   "rank": 3,
+   "symbol": "GTA 7 VII",
+   "name": "GTA 7 VII",
+   "token_address": "Aqdp7kBfi9aUmB5Eiu5ZFtM7TVFMnaUjuYTet1hhKAtj",
+   "pool_address": "BWMoGuPgHTjqojkyHrJoiY2yH7sVGm2H6JisUHvxGxuf",
+   "sources": [
+    "top_volume"
+   ],
+   "score": 60.8,
+   "components": {
+    "volume_spike": {
+     "score": 69.0,
+     "evidence": {
+      "volume_h24_usd": 25047021.8879097,
+      "turnover_h24_vs_mcap": 43.053,
+      "volume_accel_h1_annualised_vs_h24": 5.0,
+      "unique_traders_h24": 38
+     }
+    },
+    "liquidity": {
+     "score": 72.8,
+     "evidence": {
+      "reserve_usd": 190976.6577,
+      "liquidity_to_mcap": 0.328
+     }
+    },
+    "holder_structure": {
+     "score": 50.0,
+     "evidence": {
+      "note": "holder distribution unavailable",
+      "holders_count": null
+     }
+    },
+    "safety": {
+     "score": 3.5,
+     "evidence": {
+      "gt_score": 43.536201298701286,
+      "penalties": {
+       "mint_authority_active": true,
+       "freeze_authority_active": true,
+       "developer_holding_pct": 32.45
+      },
+      "is_honeypot": "unknown"
+     }
+    },
+    "momentum_persistence": {
+     "score": 100.0,
+     "evidence": {
+      "price_change_pct": {
+       "m30": 19.255,
+       "h1": 80.952,
+       "h6": 1255.506,
+       "h24": 1255.506
+      },
+      "positive_window_fraction": 1.0,
+      "note": null
+     }
+    }
+   },
+   "market": {
+    "price_usd": 0.0005823496745024162,
+    "change_h24_pct": 1255.506,
+    "volume_h24_usd": 25047021.8879097,
+    "reserve_usd": 190976.6577,
+    "market_cap_usd": null,
+    "fdv_usd": 581772.030728438,
+    "pool_age_hours": 3.8
+   },
+   "read": "24h volume $25.05M is 43.1x market cap/FDV; last-hour volume runs at 5.0x the daily pace; liquidity $191.0k; gt_score 44/100; WARNING: mint authority still active; WARNING: freeze authority still active; developer holds 32.5%."
+  },
+  {
+   "rank": 4,
+   "symbol": "QEPE",
+   "name": "Quantum Pepe",
+   "token_address": "A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL",
+   "pool_address": "ctAdHpqLb6XFdKMjhKHRnv28uP6pe3f66ABUDv7CKhG",
+   "sources": [
+    "trending"
+   ],
+   "score": 59.9,
+   "components": {
+    "volume_spike": {
+     "score": 69.5,
+     "evidence": {
+      "volume_h24_usd": 4444125.2110012,
+      "turnover_h24_vs_mcap": 6.704,
+      "volume_accel_h1_annualised_vs_h24": 2.64,
+      "unique_traders_h24": 11059
+     }
+    },
+    "liquidity": {
+     "score": 49.5,
+     "evidence": {
+      "reserve_usd": 92403.7504,
+      "liquidity_to_mcap": 0.139
+     }
+    },
+    "holder_structure": {
+     "score": 50.0,
+     "evidence": {
+      "note": "holder distribution unavailable",
+      "holders_count": null
+     }
+    },
+    "safety": {
+     "score": 57.7,
+     "evidence": {
+      "gt_score": 57.66233766233766,
+      "penalties": {},
+      "is_honeypot": "unknown"
+     }
+    },
+    "momentum_persistence": {
+     "score": 70.0,
+     "evidence": {
+      "price_change_pct": {
+       "m30": -15.164,
+       "h1": -27.422,
+       "h6": 720.944,
+       "h24": 1591.003
+      },
+      "positive_window_fraction": 0.5,
+      "note": null
+     }
+    }
+   },
+   "market": {
+    "price_usd": 0.0006796667935302235,
+    "change_h24_pct": 1591.003,
+    "volume_h24_usd": 4444125.2110012,
+    "reserve_usd": 92403.7504,
+    "market_cap_usd": null,
+    "fdv_usd": 662864.126647446,
+    "pool_age_hours": 6.1
+   },
+   "read": "24h volume $4.44M is 6.70x market cap/FDV; last-hour volume runs at 2.6x the daily pace; liquidity $92.4k; gt_score 58/100."
+  },
+  {
+   "rank": 5,
+   "symbol": "Punch",
+   "name": "パンチ",
+   "token_address": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
+   "pool_address": "A6KHMiFzn9AM7VKBtVP4fZNY9bCo2jP63R9dphaW1vrq",
+   "sources": [
+    "trending"
+   ],
+   "score": 58.8,
+   "components": {
+    "volume_spike": {
+     "score": 46.0,
+     "evidence": {
+      "volume_h24_usd": 424376.049112942,
+      "turnover_h24_vs_mcap": 1.265,
+      "volume_accel_h1_annualised_vs_h24": 0.81,
+      "unique_traders_h24": 1469
+     }
+    },
+    "liquidity": {
+     "score": 71.8,
+     "evidence": {
+      "reserve_usd": 120469.0128,
+      "liquidity_to_mcap": 0.359
+     }
+    },
+    "holder_structure": {
+     "score": 61.4,
+     "evidence": {
+      "holders_count": 23944,
+      "top10_holders_pct": 35.5875,
+      "top_11_20_pct": 8.9149,
+      "rest_pct": 43.9175
+     }
+    },
+    "safety": {
+     "score": 56.4,
+     "evidence": {
+      "gt_score": 76.44465584415585,
+      "penalties": {
+       "mint_authority_active": true,
+       "freeze_authority_active": true
+      },
+      "is_honeypot": "unknown"
+     }
+    },
+    "momentum_persistence": {
+     "score": 65.8,
+     "evidence": {
+      "price_change_pct": {
+       "m30": -9.663,
+       "h1": -0.034,
+       "h6": 6.967,
+       "h24": 89.578
+      },
+      "positive_window_fraction": 0.5,
+      "note": null
+     }
+    }
+   },
+   "market": {
+    "price_usd": 0.00033553493554849866,
+    "change_h24_pct": 89.578,
+    "volume_h24_usd": 424376.049112942,
+    "reserve_usd": 120469.0128,
+    "market_cap_usd": 335435.543507009,
+    "fdv_usd": 335435.54350701,
+    "pool_age_hours": 7388.5
+   },
+   "read": "24h volume $424.4k is 1.26x market cap/FDV; liquidity $120.5k; top-10 holders own 35.6% of supply across 23944 holders; gt_score 76/100; WARNING: mint authority still active; WARNING: freeze authority still active."
+  },
+  {
+   "rank": 6,
+   "symbol": "OMURA",
+   "name": "Quantum Whale",
+   "token_address": "44Hmr8eNMdKqyLN54eta6kGg9edmh77KSC7JdZmNo53Y",
+   "pool_address": "BVWQWvEii82Aq45r84rzdWf4Po7N6CsSAF8EprvfskRx",
+   "sources": [
+    "new_pool"
+   ],
+   "score": 57.8,
+   "components": {
+    "volume_spike": {
+     "score": 54.5,
+     "evidence": {
+      "volume_h24_usd": 22503.550120619,
+      "turnover_h24_vs_mcap": 1.583,
+      "volume_accel_h1_annualised_vs_h24": 5.0,
+      "unique_traders_h24": 85
+     }
+    },
+    "liquidity": {
+     "score": 70.5,
+     "evidence": {
+      "reserve_usd": 26186.3796,
+      "liquidity_to_mcap": 1.842
+     }
+    },
+    "holder_structure": {
+     "score": 50.0,
+     "evidence": {
+      "note": "holder distribution unavailable",
+      "holders_count": null
+     }
+    },
+    "safety": {
+     "score": 50.0,
+     "evidence": {
+      "gt_score": null,
+      "penalties": {},
+      "is_honeypot": "unknown"
+     }
+    },
+    "momentum_persistence": {
+     "score": 65.4,
+     "evidence": {
+      "price_change_pct": {
+       "m30": 13.402,
+       "h1": 13.402,
+       "h6": 13.402,
+       "h24": 13.402
+      },
+      "positive_window_fraction": 1.0,
+      "note": null
+     }
+    }
+   },
+   "market": {
+    "price_usd": 1.448109531320196e-05,
+    "change_h24_pct": 13.402,
+    "volume_h24_usd": 22503.550120619,
+    "reserve_usd": 26186.3796,
+    "market_cap_usd": null,
+    "fdv_usd": 14218.0467,
+    "pool_age_hours": 0.0
+   },
+   "read": "24h volume $22.5k is 1.58x market cap/FDV; last-hour volume runs at 5.0x the daily pace; liquidity $26.2k."
+  },
+  {
+   "rank": 7,
+   "symbol": "HOLD",
+   "name": "HOLD Act",
+   "token_address": "qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump",
+   "pool_address": "HpHVgYFGpr7oH5v3w8DEJP2GiyRAyWa4xe77T51LNd9E",
+   "sources": [
+    "trending"
+   ],
+   "score": 56.8,
+   "components": {
+    "volume_spike": {
+     "score": 56.5,
+     "evidence": {
+      "volume_h24_usd": 2443315.44649155,
+      "turnover_h24_vs_mcap": 2.642,
+      "volume_accel_h1_annualised_vs_h24": 0.46,
+      "unique_traders_h24": 11208
+     }
+    },
+    "liquidity": {
+     "score": 55.5,
+     "evidence": {
+      "reserve_usd": 108600.6057,
+      "liquidity_to_mcap": 0.117
+     }
+    },
+    "holder_structure": {
+     "score": 50.0,
+     "evidence": {
+      "note": "holder distribution unavailable",
+      "holders_count": null
+     }
+    },
+    "safety": {
+     "score": 40.2,
+     "evidence": {
+      "gt_score": 60.21068181818182,
+      "penalties": {
+       "mint_authority_active": true,
+       "freeze_authority_active": true
+      },
+      "is_honeypot": "unknown"
+     }
+    },
+    "momentum_persistence": {
+     "score": 85.0,
+     "evidence": {
+      "price_change_pct": {
+       "m30": -5.364,
+       "h1": 1.253,
+       "h6": 140.608,
+       "h24": 165.388
+      },
+      "positive_window_fraction": 0.75,
+      "note": null
+     }
+    }
+   },
+   "market": {
+    "price_usd": 0.0009263744685833785,
+    "change_h24_pct": 165.388,
+    "volume_h24_usd": 2443315.44649155,
+    "reserve_usd": 108600.6057,
+    "market_cap_usd": null,
+    "fdv_usd": 924836.783070274,
+    "pool_age_hours": 7.5
+   },
+   "read": "24h volume $2.44M is 2.64x market cap/FDV; liquidity $108.6k; gt_score 60/100; WARNING: mint authority still active; WARNING: freeze authority still active."
+  },
+  {
+   "rank": 8,
+   "symbol": "PINO",
+   "name": "Pino",
+   "token_address": "6d9fD5SxvN4DAG4SHQD8pebm8TM6XeSbYezPDjdapump",
+   "pool_address": "BHKyty1uDDxSwAkhkefn8ZwNQZjfQrmC672D2UW874dD",
+   "sources": [
+    "trending"
+   ],
+   "score": 56.6,
+   "components": {
+    "volume_spike": {
+     "score": 36.8,
+     "evidence": {
+      "volume_h24_usd": 410802.653201779,
+      "turnover_h24_vs_mcap": 0.24,
+      "volume_accel_h1_annualised_vs_h24": 2.27,
+      "unique_traders_h24": 1155
+     }
+    },
+    "liquidity": {
+     "score": 43.8,
+     "evidence": {
+      "reserve_usd": 104092.5595,
+      "liquidity_to_mcap": 0.061
+     }
+    },
+    "holder_structure": {
+     "score": 68.3,
+     "evidence": {
+      "holders_count": 1107,
+      "top10_holders_pct": 26.5339,
+      "top_11_20_pct": 14.3522,
+      "rest_pct": 39.7433
+     }
+    },
+    "safety": {
+     "score": 54.6,
+     "evidence": {
+      "gt_score": 74.64935064935065,
+      "penalties": {
+       "mint_authority_active": true,
+       "freeze_authority_active": true
+      },
+      "is_honeypot": "unknown"
+     }
+    },
+    "momentum_persistence": {
+     "score": 100.0,
+     "evidence": {
+      "price_change_pct": {
+       "m30": 5.415,
+       "h1": 3.057,
+       "h6": 61.125,
+       "h24": 144.345
+      },
+      "positive_window_fraction": 1.0,
+      "note": null
+     }
+    }
+   },
+   "market": {
+    "price_usd": 0.0018499853595148762,
+    "change_h24_pct": 144.345,
+    "volume_h24_usd": 410802.653201779,
+    "reserve_usd": 104092.5595,
+    "market_cap_usd": null,
+    "fdv_usd": 1709405.93433972,
+    "pool_age_hours": 1713.4
+   },
+   "read": "24h volume $410.8k is 0.24x market cap/FDV; last-hour volume runs at 2.3x the daily pace; liquidity $104.1k; top-10 holders own 26.5% of supply across 1107 holders; gt_score 75/100; WARNING: mint authority still active; WARNING: freeze authority still active."
+  },
+  {
+   "rank": 9,
+   "symbol": "LDR",
+   "name": "Lean Directory",
+   "token_address": "63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump",
+   "pool_address": "BwmG7qfCbcLVMnJ2b2uNeUbYKkmbY4gXazSN4qRwL7LJ",
+   "sources": [
+    "trending"
+   ],
+   "score": 55.3,
+   "components": {
+    "volume_spike": {
+     "score": 60.2,
+     "evidence": {
+      "volume_h24_usd": 996025.415911892,
+      "turnover_h24_vs_mcap": 11.01,
+      "volume_accel_h1_annualised_vs_h24": 0.3,
+      "unique_traders_h24": 3847
+     }
+    },
+    "liquidity": {
+     "score": 38.0,
+     "evidence": {
+      "reserve_usd": 21228.9364,
+      "liquidity_to_mcap": 0.235
+     }
+    },
+    "holder_structure": {
+     "score": 65.9,
+     "evidence": {
+      "holders_count": 1060,
+      "top10_holders_pct": 27.2765,
+      "top_11_20_pct": 11.1807,
+      "rest_pct": 47.2804
+     }
+    },
+    "safety": {
+     "score": 54.5,
+     "evidence": {
+      "gt_score": 74.54545454545455,
+      "penalties": {
+       "mint_authority_active": true,
+       "freeze_authority_active": true
+      },
+      "is_honeypot": "unknown"
+     }
+    },
+    "momentum_persistence": {
+     "score": 55.0,
+     "evidence": {
+      "price_change_pct": {
+       "m30": -6.438,
+       "h1": -12.567,
+       "h6": -21.971,
+       "h24": 318.346
+      },
+      "positive_window_fraction": 0.25,
+      "note": null
+     }
+    }
+   },
+   "market": {
+    "price_usd": 9.520256453650136e-05,
+    "change_h24_pct": 318.346,
+    "volume_h24_usd": 996025.415911892,
+    "reserve_usd": 21228.9364,
+    "market_cap_usd": null,
+    "fdv_usd": 90463.7001627224,
+    "pool_age_hours": 23.7
+   },
+   "read": "24h volume $996.0k is 11.0x market cap/FDV; liquidity $21.2k; top-10 holders own 27.3% of supply across 1060 holders; gt_score 75/100; WARNING: mint authority still active; WARNING: freeze authority still active."
+  },
+  {
+   "rank": 10,
+   "symbol": "OPCAT",
+   "name": "OP_CAT",
+   "token_address": "BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH",
+   "pool_address": "GjTpwasQpHWQGCaCqG5V4WHfUWXxsWLD47giJ5qQVEHR",
+   "sources": [
+    "trending"
+   ],
+   "score": 54.5,
+   "components": {
+    "volume_spike": {
+     "score": 39.5,
+     "evidence": {
+      "volume_h24_usd": 401717.86597251,
+      "turnover_h24_vs_mcap": 0.37,
+      "volume_accel_h1_annualised_vs_h24": 0.81,
+      "unique_traders_h24": 1433
+     }
+    },
+    "liquidity": {
+     "score": 47.8,
+     "evidence": {
+      "reserve_usd": 102843.3822,
+      "liquidity_to_mcap": 0.095
+     }
+    },
+    "holder_structure": {
+     "score": 63.5,
+     "evidence": {
+      "holders_count": 2309,
+      "top10_holders_pct": 31.5105,
+      "top_11_20_pct": 13.3708,
+      "rest_pct": 41.753
+     }
+    },
+    "safety": {
+     "score": 64.3,
+     "evidence": {
+      "gt_score": 64.25974025974025,
+      "penalties": {},
+      "is_honeypot": "unknown"
+     }
+    },
+    "momentum_persistence": {
+     "score": 71.8,
+     "evidence": {
+      "price_change_pct": {
+       "m30": 11.894,
+       "h1": 17.45,
+       "h6": 12.308,
+       "h24": 29.538
+      },
+      "positive_window_fraction": 1.0,
+      "note": null
+     }
+    }
+   },
+   "market": {
+    "price_usd": 0.0011849162795843273,
+    "change_h24_pct": 29.538,
+    "volume_h24_usd": 401717.86597251,
+    "reserve_usd": 102843.3822,
+    "market_cap_usd": 1084273.40353193,
+    "fdv_usd": 1084273.40353193,
+    "pool_age_hours": 151.7
+   },
+   "read": "24h volume $401.7k is 0.37x market cap/FDV; liquidity $102.8k; top-10 holders own 31.5% of supply across 2309 holders; gt_score 64/100."
+  },
+  {
+   "rank": 11,
+   "symbol": "JOSE",
+   "name": "The Hero Father",
+   "token_address": "nHNRQxyPyqb5DJrKgV9e3rkgqUgZ2wW1iqm3tkMaFDJ",
+   "pool_address": "DooKsMJL138KtXmumQ14rrupLFPXwTDyn1azRzUXHcWH",
+   "sources": [
+    "trending"
+   ],
+   "score": 52.7,
+   "components": {
+    "volume_spike": {
+     "score": 62.2,
+     "evidence": {
+      "volume_h24_usd": 770028.09005579,
+      "turnover_h24_vs_mcap": 21.638,
+      "volume_accel_h1_annualised_vs_h24": 0.19,
+      "unique_traders_h24": 4285
+     }
+    },
+    "liquidity": {
+     "score": 41.0,
+     "evidence": {
+      "reserve_usd": 13059.7351,
+      "liquidity_to_mcap": 0.367
+     }
+    },
+    "holder_structure": {
+     "score": 51.0,
+     "evidence": {
+      "holders_count": 797,
+      "top10_holders_pct": 37.8717,
+      "top_11_20_pct": 11.6906,
+      "rest_pct": 37.979
+     }
+    },
+    "safety": {
+     "score": 45.7,
+     "evidence": {
+      "gt_score": 65.71428571428571,
+      "penalties": {
+       "mint_authority_active": true,
+       "freeze_authority_active": true
+      },
+      "is_honeypot": "unknown"
+     }
+    },
+    "momentum_persistence": {
+     "score": 58.4,
+     "evidence": {
+      "price_change_pct": {
+       "m30": 4.125,
+       "h1": 10.546,
+       "h6": -7.306,
+       "h24": 33.495
+      },
+      "positive_window_fraction": 0.75,
+      "note": null
+     }
+    }
+   },
+   "market": {
+    "price_usd": 3.52053932078594e-05,
+    "change_h24_pct": 33.495,
+    "volume_h24_usd": 770028.09005579,
+    "reserve_usd": 13059.7351,
+    "market_cap_usd": null,
+    "fdv_usd": 35587.4544225358,
+    "pool_age_hours": 19.5
+   },
+   "read": "24h volume $770.0k is 21.6x market cap/FDV; liquidity $13.1k; top-10 holders own 37.9% of supply across 797 holders; gt_score 66/100; WARNING: mint authority still active; WARNING: freeze authority still active."
+  },
+  {
+   "rank": 12,
+   "symbol": "QNTS",
+   "name": "Quantiss",
+   "token_address": "BBMpZ9mse6hiG2SyWVBSgZFwNqRQSoZ8PaarMzvZpump",
+   "pool_address": "GtdLqCa8hM3brCRbuJRGU1yM7Hyt7dvjv6n3oUayqZf1",
+   "sources": [
+    "trending"
+   ],
+   "score": 51.4,
+   "components": {
+    "volume_spike": {
+     "score": 49.2,
+     "evidence": {
+      "volume_h24_usd": 1661039.56262568,
+      "turnover_h24_vs_mcap": 2.686,
+      "volume_accel_h1_annualised_vs_h24": 0.08,
+      "unique_traders_h24": 3198
+     }
+    },
+    "liquidity": {
+     "score": 37.2,
+     "evidence": {
+      "reserve_usd": 52989.5724,
+      "liquidity_to_mcap": 0.086
+     }
+    },
+    "holder_structure": {
+     "score": 50.0,
+     "evidence": {
+      "note": "holder distribution unavailable",
+      "holders_count": null
+     }
+    },
+    "safety": {
+     "score": 43.0,
+     "evidence": {
+      "gt_score": 68.04344155844156,
+      "penalties": {
+       "mint_authority_active": true,
+       "freeze_authority_active": true,
+       "developer_holding_pct": 5.06
+      },
+      "is_honeypot": "unknown"
+     }
+    },
+    "momentum_persistence": {
+     "score": 85.0,
+     "evidence": {
+      "price_change_pct": {
+       "m30": 0.114,
+       "h1": 11.142,
+       "h6": -6.568,
+       "h24": 1123.343
+      },
+      "positive_window_fraction": 0.75,
+      "note": null
+     }
+    }
+   },
+   "market": {
+    "price_usd": 0.0006190988273274203,
+    "change_h24_pct": 1123.343,
+    "volume_h24_usd": 1661039.56262568,
+    "reserve_usd": 52989.5724,
+    "market_cap_usd": null,
+    "fdv_usd": 618484.20524652,
+    "pool_age_hours": 8.4
+   },
+   "read": "24h volume $1.66M is 2.69x market cap/FDV; liquidity $53.0k; gt_score 68/100; WARNING: mint authority still active; WARNING: freeze authority still active; developer holds 5.1%."
+  },
+  {
+   "rank": 13,
+   "symbol": "ETCHY",
+   "name": "Etchy",
+   "token_address": "AeWnuvA5W74DQnV8oeLEVy5mWHkiudicQXNEJMz7pump",
+   "pool_address": "CaJdoeP2j7nLKrTmDCKrWyd2fwkb3YeBhRsQk3JAYf9U",
+   "sources": [
+    "new_pool"
+   ],
+   "score": 48.5,
+   "components": {
+    "volume_spike": {
+     "score": 39.0,
+     "evidence": {
+      "volume_h24_usd": 1321.2021209334,
+      "turnover_h24_vs_mcap": 0.074,
+      "volume_accel_h1_annualised_vs_h24": 5.0,
+      "unique_traders_h24": 108
+     }
+    },
+    "liquidity": {
+     "score": 55.0,
+     "evidence": {
+      "reserve_usd": 16853.5036,
+      "liquidity_to_mcap": 0.945
+     }
+    },
+    "holder_structure": {
+     "score": 50.0,
+     "evidence": {
+      "note": "holder distribution unavailable",
+      "holders_count": null
+     }
+    },
+    "safety": {
+     "score": 5.1,
+     "evidence": {
+      "gt_score": 25.142857142857146,
+      "penalties": {
+       "mint_authority_active": true,
+       "freeze_authority_active": true
+      },
+      "is_honeypot": "unknown"
+     }
+    },
+    "momentum_persistence": {
+     "score": 100.0,
+     "evidence": {
+      "price_change_pct": {
+       "m30": 149.09,
+       "h1": 149.09,
+       "h6": 149.09,
+       "h24": 149.09
+      },
+      "positive_window_fraction": 1.0,
+      "note": null
+     }
+    }
+   },
+   "market": {
+    "price_usd": 1.818786919471047e-05,
+    "change_h24_pct": 149.09,
+    "volume_h24_usd": 1321.2021209334,
+    "reserve_usd": 16853.5036,
+    "market_cap_usd": null,
+    "fdv_usd": 17836.94647,
+    "pool_age_hours": 0.0
+   },
+   "read": "24h volume $1.3k is 0.07x market cap/FDV; last-hour volume runs at 5.0x the daily pace; liquidity $16.9k; gt_score 25/100; WARNING: mint authority still active; WARNING: freeze authority still active."
+  },
+  {
+   "rank": 14,
+   "symbol": "TWO",
+   "name": "TwoStrangers",
+   "token_address": "GfycAEgeXq7cKrctUuDKfCpsZw2T8WESghGyNwKqvEQb",
+   "pool_address": "4xJc7TLAVF2xUTBr3u9Ft89GhJNtzgCuMc8uRunvkewA",
+   "sources": [
+    "new_pool"
+   ],
+   "score": 46.5,
+   "components": {
+    "volume_spike": {
+     "score": 42.5,
+     "evidence": {
+      "volume_h24_usd": 1264.1252307198,
+      "turnover_h24_vs_mcap": 0.107,
+      "volume_accel_h1_annualised_vs_h24": 5.0,
+      "unique_traders_h24": 111
+     }
+    },
+    "liquidity": {
+     "score": 70.0,
+     "evidence": {
+      "reserve_usd": 23115.3345,
+      "liquidity_to_mcap": 1.954
+     }
+    },
+    "holder_structure": {
+     "score": 50.0,
+     "evidence": {
+      "note": "holder distribution unavailable",
+      "holders_count": null
+     }
+    },
+    "safety": {
+     "score": 4.1,
+     "evidence": {
+      "gt_score": 24.103896103896105,
+      "penalties": {
+       "mint_authority_active": true,
+       "freeze_authority_active": true
+      },
+      "is_honeypot": "unknown"
+     }
+    },
+    "momentum_persistence": {
+     "score": 61.2,
+     "evidence": {
+      "price_change_pct": {
+       "m30": 2.987,
+       "h1": 2.987,
+       "h6": 2.987,
+       "h24": 2.987
+      },
+      "positive_window_fraction": 1.0,
+      "note": null
+     }
+    }
+   },
+   "market": {
+    "price_usd": 1.1912999362535663e-05,
+    "change_h24_pct": 2.987,
+    "volume_h24_usd": 1264.1252307198,
+    "reserve_usd": 23115.3345,
+    "market_cap_usd": null,
+    "fdv_usd": 11829.9673,
+    "pool_age_hours": 0.0
+   },
+   "read": "24h volume $1.3k is 0.11x market cap/FDV; last-hour volume runs at 5.0x the daily pace; liquidity $23.1k; gt_score 24/100; WARNING: mint authority still active; WARNING: freeze authority still active."
+  },
+  {
+   "rank": 15,
+   "symbol": "TOAD",
+   "name": "The Toad Cat",
+   "token_address": "GWuxZQ7iSCVjWxxVWt28psK1mLaL37sGzSA2yZHcpump",
+   "pool_address": "ACmvLqVzqaJYgp7jQLEs1T59r9SeXXnyHo7NcyTsy8r9",
+   "sources": [
+    "new_pool"
+   ],
+   "score": 45.2,
+   "components": {
+    "volume_spike": {
+     "score": 28.0,
+     "evidence": {
+      "volume_h24_usd": 469.733211154,
+      "turnover_h24_vs_mcap": 0.065,
+      "volume_accel_h1_annualised_vs_h24": 5.0,
+      "unique_traders_h24": 3
+     }
+    },
+    "liquidity": {
+     "score": 36.8,
+     "evidence": {
+      "reserve_usd": 3282.971,
+      "liquidity_to_mcap": 0.458
+     }
+    },
+    "holder_structure": {
+     "score": 50.0,
+     "evidence": {
+      "note": "holder distribution unavailable",
+      "holders_count": null
+     }
+    },
+    "safety": {
+     "score": 30.0,
+     "evidence": {
+      "gt_score": null,
+      "penalties": {
+       "mint_authority_active": true,
+       "freeze_authority_active": true
+      },
+      "is_honeypot": "unknown"
+     }
+    },
+    "momentum_persistence": {
+     "score": 100.0,
+     "evidence": {
+      "price_change_pct": {
+       "m30": 109.84,
+       "h1": 109.84,
+       "h6": 109.84,
+       "h24": 109.84
+      },
+      "positive_window_fraction": 1.0,
+      "note": null
+     }
+    }
+   },
+   "market": {
+    "price_usd": 3.5877703938982728e-06,
+    "change_h24_pct": 109.84,
+    "volume_h24_usd": 469.733211154,
+    "reserve_usd": 3282.971,
+    "market_cap_usd": null,
+    "fdv_usd": 7175.540788,
+    "pool_age_hours": 0.0
+   },
+   "read": "24h volume $470 is 0.07x market cap/FDV; last-hour volume runs at 5.0x the daily pace; liquidity $3.3k; WARNING: mint authority still active; WARNING: freeze authority still active."
+  },
+  {
+   "rank": 16,
+   "symbol": "OMURA",
+   "name": "Quantum Whale",
+   "token_address": "2UKGByEYuWE2KsnkUXKn6CXx43H7CcvWHer5tWxaj6vN",
+   "pool_address": "UN6EjGqvvT8wnoubFruPpKxFnxz5NVu9VmqHdVLBWzX",
+   "sources": [
+    "new_pool"
+   ],
+   "score": 44.8,
+   "components": {
+    "volume_spike": {
+     "score": 51.2,
+     "evidence": {
+      "volume_h24_usd": 29874.5059364243,
+      "turnover_h24_vs_mcap": 0.527,
+      "volume_accel_h1_annualised_vs_h24": 5.0,
+      "unique_traders_h24": 91
+     }
+    },
+    "liquidity": {
+     "score": 42.0,
+     "evidence": {
+      "reserve_usd": 18601.5548,
+      "liquidity_to_mcap": 0.328
+     }
+    },
+    "holder_structure": {
+     "score": 50.0,
+     "evidence": {
+      "note": "holder distribution unavailable",
+      "holders_count": null
+     }
+    },
+    "safety": {
+     "score": 2.0,
+     "evidence": {
+      "gt_score": 22.025974025974026,
+      "penalties": {
+       "mint_authority_active": true,
+       "freeze_authority_active": true
+      },
+      "is_honeypot": "unknown"
+     }
+    },
+    "momentum_persistence": {
+     "score": 71.4,
+     "evidence": {
+      "price_change_pct": {
+       "m30": 28.395,
+       "h1": 28.395,
+       "h6": 28.395,
+       "h24": 28.395
+      },
+      "positive_window_fraction": 1.0,
+      "note": null
+     }
+    }
+   },
+   "market": {
+    "price_usd": 5.6635837685274264e-05,
+    "change_h24_pct": 28.395,
+    "volume_h24_usd": 29874.5059364243,
+    "reserve_usd": 18601.5548,
+    "market_cap_usd": null,
+    "fdv_usd": 56635.83769,
+    "pool_age_hours": 0.0
+   },
+   "read": "24h volume $29.9k is 0.53x market cap/FDV; last-hour volume runs at 5.0x the daily pace; liquidity $18.6k; gt_score 22/100; WARNING: mint authority still active; WARNING: freeze authority still active."
+  },
+  {
+   "rank": 17,
+   "symbol": "OMURA",
+   "name": "Quantum Whale",
+   "token_address": "C3cszFbGoxWyMNvHGhijys85MJjesx5DQT1bBgRRjgin",
+   "pool_address": "3Au87aqi4tUQHoftasTNPswJnUruMZNtJ4267psvLdV4",
+   "sources": [
+    "new_pool"
+   ],
+   "score": 44.3,
+   "components": {
+    "volume_spike": {
+     "score": 52.8,
+     "evidence": {
+      "volume_h24_usd": 22602.4898070665,
+      "turnover_h24_vs_mcap": 0.455,
+      "volume_accel_h1_annualised_vs_h24": 5.0,
+      "unique_traders_h24": 117
+     }
+    },
+    "liquidity": {
+     "score": 29.2,
+     "evidence": {
+      "reserve_usd": 12947.2128,
+      "liquidity_to_mcap": 0.261
+     }
+    },
+    "holder_structure": {
+     "score": 50.0,
+     "evidence": {
+      "note": "holder distribution unavailable",
+      "holders_count": null
+     }
+    },
+    "safety": {
+     "score": 2.0,
+     "evidence": {
+      "gt_score": 22.025974025974026,
+      "penalties": {
+       "mint_authority_active": true,
+       "freeze_authority_active": true
+      },
+      "is_honeypot": "unknown"
+     }
+    },
+    "momentum_persistence": {
+     "score": 82.3,
+     "evidence": {
+      "price_change_pct": {
+       "m30": 55.686,
+       "h1": 55.686,
+       "h6": 55.686,
+       "h24": 55.686
+      },
+      "positive_window_fraction": 1.0,
+      "note": null
+     }
+    }
+   },
+   "market": {
+    "price_usd": 5.187604872138555e-05,
+    "change_h24_pct": 55.686,
+    "volume_h24_usd": 22602.4898070665,
+    "reserve_usd": 12947.2128,
+    "market_cap_usd": null,
+    "fdv_usd": 49672.39338,
+    "pool_age_hours": 0.0
+   },
+   "read": "24h volume $22.6k is 0.46x market cap/FDV; last-hour volume runs at 5.0x the daily pace; liquidity $12.9k; gt_score 22/100; WARNING: mint authority still active; WARNING: freeze authority still active."
+  },
+  {
+   "rank": 18,
+   "symbol": "1%",
+   "name": "PIRATE TOKEN ACCES COIN",
+   "token_address": "5f2mhaxWtgUMEkkwiiZDoyVP73Lo65a9MEweuKDNpump",
+   "pool_address": "6E6XMcitJHnm1gb36QqxbRpfihm9p15hgGFxNB5jjhr5",
+   "sources": [
+    "new_pool"
+   ],
+   "score": 40.6,
+   "components": {
+    "volume_spike": {
+     "score": 27.0,
+     "evidence": {
+      "volume_h24_usd": 239.0715634061,
+      "turnover_h24_vs_mcap": 0.02,
+      "volume_accel_h1_annualised_vs_h24": 5.0,
+      "unique_traders_h24": 4
+     }
+    },
+    "liquidity": {
+     "score": 37.8,
+     "evidence": {
+      "reserve_usd": 4669.9787,
+      "liquidity_to_mcap": 0.387
+     }
+    },
+    "holder_structure": {
+     "score": 50.0,
+     "evidence": {
+      "note": "holder distribution unavailable",
+      "holders_count": null
+     }
+    },
+    "safety": {
+     "score": 0.0,
+     "evidence": {
+      "gt_score": 19.74025974025974,
+      "penalties": {
+       "mint_authority_active": true,
+       "freeze_authority_active": true
+      },
+      "is_honeypot": "unknown"
+     }
+    },
+    "momentum_persistence": {
+     "score": 100.0,
+     "evidence": {
+      "price_change_pct": {
+       "m30": 253.329,
+       "h1": 253.329,
+       "h6": 253.329,
+       "h24": 253.329
+      },
+      "positive_window_fraction": 1.0,
+      "note": null
+     }
+    }
+   },
+   "market": {
+    "price_usd": 6.03242763276299e-06,
+    "change_h24_pct": 253.329,
+    "volume_h24_usd": 239.0715634061,
+    "reserve_usd": 4669.9787,
+    "market_cap_usd": null,
+    "fdv_usd": 12064.855266,
+    "pool_age_hours": 0.0
+   },
+   "read": "24h volume $239 is 0.02x market cap/FDV; last-hour volume runs at 5.0x the daily pace; liquidity $4.7k; gt_score 20/100; WARNING: mint authority still active; WARNING: freeze authority still active."
+  },
+  {
+   "rank": 19,
+   "symbol": "HDG",
+   "name": "HDG",
+   "token_address": "9EgZAESdSUS7spULbuej9hYYizV8vgGaeVMJCCiYpump",
+   "pool_address": "98NSRrhAn6zKnLEtbUytx92QsbvLQkaQLPicLnp9SZn7",
+   "sources": [
+    "new_pool"
+   ],
+   "score": 40.6,
+   "components": {
+    "volume_spike": {
+     "score": 27.2,
+     "evidence": {
+      "volume_h24_usd": 89.6506041834,
+      "turnover_h24_vs_mcap": 0.01,
+      "volume_accel_h1_annualised_vs_h24": 5.0,
+      "unique_traders_h24": 10
+     }
+    },
+    "liquidity": {
+     "score": 37.2,
+     "evidence": {
+      "reserve_usd": 3588.8269,
+      "liquidity_to_mcap": 0.395
+     }
+    },
+    "holder_structure": {
+     "score": 50.0,
+     "evidence": {
+      "note": "holder distribution unavailable",
+      "holders_count": null
+     }
+    },
+    "safety": {
+     "score": 0.0,
+     "evidence": {
+      "gt_score": 19.74025974025974,
+      "penalties": {
+       "mint_authority_active": true,
+       "freeze_authority_active": true
+      },
+      "is_honeypot": "unknown"
+     }
+    },
+    "momentum_persistence": {
+     "score": 100.0,
+     "evidence": {
+      "price_change_pct": {
+       "m30": 166.052,
+       "h1": 166.052,
+       "h6": 166.052,
+       "h24": 166.052
+      },
+      "positive_window_fraction": 1.0,
+      "note": null
+     }
+    }
+   },
+   "market": {
+    "price_usd": 4.540269153294017e-06,
+    "change_h24_pct": 166.052,
+    "volume_h24_usd": 89.6506041834,
+    "reserve_usd": 3588.8269,
+    "market_cap_usd": null,
+    "fdv_usd": 9080.538306,
+    "pool_age_hours": 0.0
+   },
+   "read": "24h volume $90 is 0.01x market cap/FDV; last-hour volume runs at 5.0x the daily pace; liquidity $3.6k; gt_score 20/100; WARNING: mint authority still active; WARNING: freeze authority still active."
+  },
+  {
+   "rank": 20,
+   "symbol": "OMURA",
+   "name": "Quantum Whale",
+   "token_address": "3WUogjcTuv3qT6AXywZRw5xDGCqtru8gxmcpd3G9pump",
+   "pool_address": "5JDi4kRN4LTPZ8No4Yz7G9KVM7xAdZXfTxDzRbuihVkk",
+   "sources": [
+    "new_pool"
+   ],
+   "score": 39.1,
+   "components": {
+    "volume_spike": {
+     "score": 39.5,
+     "evidence": {
+      "volume_h24_usd": 713.8195510002,
+      "turnover_h24_vs_mcap": 0.31,
+      "volume_accel_h1_annualised_vs_h24": 5.0,
+      "unique_traders_h24": 5
+     }
+    },
+    "liquidity": {
+     "score": 36.2,
+     "evidence": {
+      "reserve_usd": 1895.6007,
+      "liquidity_to_mcap": 0.822
+     }
+    },
+    "holder_structure": {
+     "score": 50.0,
+     "evidence": {
+      "note": "holder distribution unavailable",
+      "holders_count": null
+     }
+    },
+    "safety": {
+     "score": 1.8,
+     "evidence": {
+      "gt_score": 21.818181818181817,
+      "penalties": {
+       "mint_authority_active": true,
+       "freeze_authority_active": true
+      },
+      "is_honeypot": "unknown"
+     }
+    },
+    "momentum_persistence": {
+     "score": 64.8,
+     "evidence": {
+      "price_change_pct": {
+       "m30": 11.977,
+       "h1": 11.977,
+       "h6": 11.977,
+       "h24": 11.977
+      },
+      "positive_window_fraction": 1.0,
+      "note": null
+     }
+    }
+   },
+   "market": {
+    "price_usd": 1.7390130167126035e-06,
+    "change_h24_pct": 11.977,
+    "volume_h24_usd": 713.8195510002,
+    "reserve_usd": 1895.6007,
+    "market_cap_usd": null,
+    "fdv_usd": 2305.918441,
+    "pool_age_hours": 0.0
+   },
+   "read": "24h volume $714 is 0.31x market cap/FDV; last-hour volume runs at 5.0x the daily pace; liquidity $1.9k; gt_score 22/100; WARNING: mint authority still active; WARNING: freeze authority still active."
+  }
+ ],
+ "filtered_out": []
+}

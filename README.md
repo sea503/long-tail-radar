@@ -13,9 +13,18 @@ auto-trading, no movement of funds.
 ## Status
 
 Phase 1 done (2026-12-08): live data pipeline + scoring + ranked report,
-verified end-to-end on real CoinGecko data. See `PROGRESS.md` for the
-run results and API quirks. Next: scheduled repeat runs (time series),
-weight tuning, a minimal dashboard, screenshots and the demo video.
+verified end-to-end on real CoinGecko data. The agent now runs hourly,
+storing a time series of snapshots. See `PROGRESS.md` for run results
+and API quirks. Next: weight tuning, screenshots and the demo video.
+
+## Live demo
+
+**Dashboard: https://sea503.github.io/long-tail-radar/** — the latest
+hourly snapshot rendered as a ranked table with per-dimension scores;
+click any row for the evidence behind its score. The page in
+`dashboard/` is generated from the agent's ranking JSON by
+`gen_dashboard.py` (snapshot data baked in; no API key involved).
+Data by CoinGecko API.
 
 ## Install
 
